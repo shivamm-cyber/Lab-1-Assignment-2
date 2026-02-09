@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>🎯 Smart Event Dashboard</h1>
+
+    <div class="dashboard">
+        <div class="card left">
+            <h2>Add New Event</h2>
+
+            <label>Event Title</label>
+            <input type="text" id="title" placeholder="Enter event title">
+
+            <label>Event Date</label>
+            <input type="date" id="date">
+
+            <label>Category</label>
+            <select id="category">
+                <option value="gaming">Gaming</option>
+                <option value="workshop">Workshop</option>
+                <option value="meetup">Meetup</option>
+                <option value="social">Social</option>
+                <option value="party">Party</option>
+                <option value="study">Study</option>
+                <option value="sleep">Sleep</option>
+            </select>
+
+            <label>Description</label>
+            <textarea id="description" placeholder="Event details..."></textarea>
+
+            <button onclick="addEvent()">Add Event</button>
+        </div>
+
+        <div class="card right">
+            <h2>My Events</h2>
+
+            <div class="top-buttons">
+                <button onclick="clearEvents()">Clear All Events</button>
+                <button onclick="addSample()">Add Sample Events</button>
+            </div>
+
+            <div id="eventList" class="empty">
+                No events yet. Add your first event!
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
